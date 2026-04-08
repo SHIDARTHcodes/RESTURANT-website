@@ -1,0 +1,7 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#FEF3C7"/>
+  <rect x="100" y="150" width="600" height="350" fill="#92400E"/>
+  <rect x="150" y="200" width="250" height="250" fill="#FCD34D"/>
+  <rect x="450" y="200" width="250" height="250" fill="#FCD34D"/>
+  <text x="50%" y="550" font-family="Arial, sans-serif" font-size="28" fill="#78350F" text-anchor="middle" font-weight="bold">Executive Suite</text>
+</svg>
